@@ -1,0 +1,16 @@
+name: task_manager
+description: Application CLI de gestion des tâches en Dart
+version: 1.0.0
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  # Aucune dépendance externe requise - utilise uniquement la stdlib Dart
+
+dev_dependencies:
+  lints: ^2.0.0
+
+# Configuration pour l'exécutable
+executables:
+  task_manager: tache
